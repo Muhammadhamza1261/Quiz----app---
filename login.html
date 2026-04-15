@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Login</title>
+</head>
+<style>
+    body{
+        background-color: rgb(64, 64, 80);;
+    }
+    #box{
+        margin: 0 auto;
+        width: 300px;
+        height: 400px;
+        border: 2px solid white;
+        border-radius: 10px;
+        margin-top: 100px;
+    }
+    #box input{
+      width: 200px;
+      height: 50px;
+      margin-left: 50px;
+      border-radius: 10px;
+    color: white;
+      background-color:  rgb(176, 176, 190);
+    
+    }
+    #box button{
+      width: 150px;
+      height: 50px;
+      margin-left: 80px;
+      border-radius: 10px;
+    color: white;
+      background-color:  rgb(176, 176, 190); 
+    }
+    #box p{
+        text-align: center;
+        color: white;
+    }
+    #box p a {
+        color: yellow;
+        text-decoration: none;
+    }
+    #box h2{
+        text-align: center;
+        color: yellow;
+    }
+</style>
+<body>
+<div id="box">
+<h2>Login</h2>
+
+<input type="text" id="user" placeholder="Username"><br><br>
+<input type="password" id="pass" placeholder="Password"><br><br>
+
+<button onclick="login()">Login</button>
+
+<p>Don't have account? <a href="signup.html">Sign Up</a></p>
+</div>
+<script>
+function login() {
+  let username = document.getElementById("user").value;
+  let password = document.getElementById("pass").value;
+
+  let savedUser = localStorage.getItem("username");
+  let savedPass = localStorage.getItem("password");
+
+  if(username === savedUser && password === savedPass) {
+    alert("Login Successful!");
+    window.location.href = "index.html";
+  } else {
+    alert("Wrong Username or Password");
+  }
+}
+</script>
+
+</body>
+</html>
