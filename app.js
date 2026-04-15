@@ -109,7 +109,7 @@ function nextQuestion() {
 
     if(index > questions.length - 1){
         alert("Question End..");
-        alert((score / questions.length) * 100 + "%");
+        alert("your score is" + (score / questions.length) * 100 + "%");
     } else {   
         ques.innerText = questions[index].question;
         option1.innerText = questions[index].option1;
